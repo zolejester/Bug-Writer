@@ -1,0 +1,16 @@
+Step 1: Possibly in JaaS / Another web app
+Step 2: User Input (Bug description)
+Step 3: API calls the model
+Step 4: Calls Vector DB to identifiy bug type
+Step 5: Checks and ask user to add missing information
+Step 6: Appends info to last context as user input (Including bug type identified)
+Step 7: Writes Bugs
+Step 8: Suggest Fields, required attachments
+Step 9: Create / Edit bug ticket using user's Jaas Token?
+
+
+information validation, context management, and ticket creation
+
+What next ?
+Need info on Inference Engine
+
